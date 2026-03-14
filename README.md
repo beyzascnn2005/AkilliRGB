@@ -18,7 +18,7 @@ Kullanıcı, bir buton ile renk seçimi yapabilir ve başka bir buton ile manuel
 
 - 3 renkli LED kontrolü: kırmızı, yeşil, mavi  
 
-- Renk seçimi: 1 → kırmızı, 2 → yeşil, 3 → mavi, 4 → kapalı  
+- Renk seçimi: Butonun basılma sayısına bağlı olarak durum kontrolü (State Control) yapılır: 1 → Kırmızı, 2 → Yeşil, 3 → Mavi, 4 → Kapalı  
 
 - Modlar:
 
